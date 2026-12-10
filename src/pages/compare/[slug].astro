@@ -5,6 +5,7 @@ import Faq from '../../components/Faq.astro';
 import { comparisons, getComparison, comparisonFoods, COMPARE_ROWS } from '../../data/comparisons.js';
 import { foodLists } from '../../data/foodLists.js';
 import { recipes } from '../../data/recipes.js';
+import { articleSchema, siteModifiedISO, fmtDate } from '../../data/siteDates.js';
 
 export async function getStaticPaths() {
   return comparisons.map((c) => ({
@@ -59,6 +60,7 @@ const faqSchema = {
 };
 ---
 <Base title={`${comparison.title}: Full Nutrition Comparison | welanutria`} description={comparison.description} current="compare">
+  <JsonLd schema={articleSchema({ title: comparison.title, description: comparison.description, url })} />
   <JsonLd schema={breadcrumb} />
   <JsonLd schema={faqSchema} />
 
@@ -67,6 +69,7 @@ const faqSchema = {
 
     <header class="cmp-head">
       <h1>{comparison.title}</h1>
+      <p class="post-meta">Updated <time datetime={siteModifiedISO}>{fmtDate(siteModifiedISO)}</time></p>
       <p class="lede">{comparison.intro}</p>
       <div class="share-row">
         <button class="share-btn" id="shareBtn" type="button" aria-label="Share">
