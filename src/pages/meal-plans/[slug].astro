@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import { mealPlans, getMealPlan, dayTotals, planAverage } from '../../data/mealPlans.js';
+import { articleSchema, siteModifiedISO, fmtDate } from '../../data/siteDates.js';
 
 export async function getStaticPaths() {
   return mealPlans.map((plan) => ({
@@ -34,6 +35,7 @@ const breadcrumb = {
 };
 ---
 <Base title={`${plan.h1} | welanutria`} description={plan.description} current="meal-plans">
+  <JsonLd schema={articleSchema({ title: plan.h1, description: plan.description, url })} />
   <JsonLd schema={breadcrumb} />
 
   <article class="plan wrap">
@@ -42,6 +44,7 @@ const breadcrumb = {
     <header class="plan-head">
       <div class="tags">{plan.tags.map((t) => <span class="tag">{t}</span>)}</div>
       <h1>{plan.h1}</h1>
+      <p class="post-meta">Updated <time datetime={siteModifiedISO}>{fmtDate(siteModifiedISO)}</time></p>
       <p class="lede">{plan.intro}</p>
       <div class="share-row">
         <button class="share-btn" id="shareBtn" type="button" aria-label="Share this plan">
