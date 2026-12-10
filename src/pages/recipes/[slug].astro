@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import { recipes, getRecipe } from '../../data/recipes.js';
+import { articleSchema, sitePublishedISO, siteModifiedISO, fmtDate } from '../../data/siteDates.js';
 
 export async function getStaticPaths() {
   return recipes.map((recipe) => ({
@@ -38,6 +39,8 @@ const recipeSchema = {
   recipeCategory: recipe.mealType,
   recipeCuisine: recipe.cuisine || 'Healthy',
   keywords: recipe.tags.join(', '),
+  datePublished: sitePublishedISO,
+  dateModified: siteModifiedISO,
   totalTime: `PT${recipe.time}M`,
   recipeYield: `${recipe.servings} servings`,
   recipeIngredient: recipe.ingredients.map((i) => `${i.metric} ${i.item}`),
@@ -69,6 +72,7 @@ const breadcrumb = {
 };
 ---
 <Base title={`${recipe.title} Recipe | welanutria`} description={recipe.description} current="recipes" ogType="article" image={recipe.image ? `/img/recipes/${recipe.image}` : ''}>
+  <JsonLd schema={articleSchema({ title: recipe.title, description: recipe.description, url, image: imgUrl ? [imgUrl] : undefined })} />
   <JsonLd schema={recipeSchema} />
   <JsonLd schema={breadcrumb} />
 
@@ -81,6 +85,7 @@ const breadcrumb = {
       </div>
       <h1>{recipe.title}</h1>
       <p class="lede">{recipe.description}</p>
+      <p class="post-meta">Updated <time datetime={siteModifiedISO}>{fmtDate(siteModifiedISO)}</time></p>
       <div class="share-row">
         <button class="share-btn" id="shareBtn" type="button" aria-label="Share this recipe">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg>
