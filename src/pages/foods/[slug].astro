@@ -6,6 +6,7 @@ import { foodLists } from '../../data/foodLists.js';
 import { comparisons } from '../../data/comparisons.js';
 import { recipes } from '../../data/recipes.js';
 import { foodPages } from '../../data/foodPages.js';
+import { articleSchema, siteModifiedISO, fmtDate } from '../../data/siteDates.js';
 
 export function getStaticPaths() {
   return foodPages.map((page) => ({ params: { slug: page.slug }, props: { page } }));
@@ -94,6 +95,7 @@ const hasExploreRow = featureRecipe || compareCard || hasGuide;
   description={`${displayName} nutrition per 100g and per serving: ${food.cal} calories, ${food.protein}g protein. Benefits, recipes and how to eat it.`}
   current=""
 >
+  <script type="application/ld+json" set:html={JSON.stringify(articleSchema({ title: `${displayName} Nutrition`, description: `${displayName} nutrition per 100g and per serving.`, url }))} />
   <script type="application/ld+json" set:html={JSON.stringify(nutritionSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumb)} />
 
@@ -106,6 +108,7 @@ const hasExploreRow = featureRecipe || compareCard || hasGuide;
       <p class="fh-eyebrow">{food.category}</p>
       <h1>{displayName}</h1>
       <p class="fh-lede">{page.lede}</p>
+      <p class="post-meta">Updated <time datetime={siteModifiedISO}>{fmtDate(siteModifiedISO)}</time></p>
       <div class="fh-badges">
         {badges.map((b) => <span class="fh-badge">{b}</span>)}
       </div>
