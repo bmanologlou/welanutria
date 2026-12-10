@@ -5,6 +5,7 @@ import Faq from '../../components/Faq.astro';
 import { foodLists, getList } from '../../data/foodLists.js';
 import { foods, perServing } from '../../data/foods.js';
 import { foodPages } from '../../data/foodPages.js';
+import { articleSchema, siteModifiedISO, fmtDate } from '../../data/siteDates.js';
 
 // Map DB food name -> food page slug, so list rows can link to /foods/<slug>/
 const foodPageBySlug = new Map(foodPages.map((p) => [p.dbName, p.slug]));
@@ -61,8 +62,11 @@ const breadcrumb = {
 
 // Resolve related lists
 const relatedLists = (list.related.lists || []).map((s) => getList(s)).filter(Boolean);
+
+const article = articleSchema({ title: list.h1, description: list.description, url });
 ---
 <Base title={`${list.title}: Ranked by ${list.metricLabel} | welanutria`} description={list.description} current="food-lists">
+  <JsonLd schema={article} />
   <JsonLd schema={itemList} />
   <JsonLd schema={breadcrumb} />
 
@@ -73,6 +77,7 @@ const relatedLists = (list.related.lists || []).map((s) => getList(s)).filter(Bo
       <p class="eyebrow">Food List</p>
       <h1>{list.h1}</h1>
       <p class="lede">{list.intro}</p>
+      <p class="post-meta">Updated <time datetime={siteModifiedISO}>{fmtDate(siteModifiedISO)}</time></p>
       <div class="share-row">
         <button class="share-btn" id="shareBtn" type="button" aria-label="Share this list">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg>
