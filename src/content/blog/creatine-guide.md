@@ -1,6 +1,6 @@
 ---
 title: "Creatine: What It Does, Benefits and How to Take It"
-description: "A clear, evidence-based guide to creatine: what it is, what it does, the proven benefits, how to take it, and the common myths, for beginners and beyond the gym."
+description: "An evidence-based guide to creatine: what it does, the proven benefits, how to take it, and the common myths."
 pubDate: 2026-10-08
 relatedCalculators:
   - name: "Protein Calculator"

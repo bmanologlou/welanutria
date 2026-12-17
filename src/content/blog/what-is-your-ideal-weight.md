@@ -1,6 +1,6 @@
 ---
 title: "What Is Your Ideal Weight? Why It's a Range, Not a Number"
-description: "There's no single perfect weight for your height. Here's how to find a healthy weight range, why a range beats one number, and what else affects your best weight."
+description: "There's no single perfect weight for your height. How to find a healthy weight range, and why a range beats one number."
 pubDate: 2026-06-18
 relatedCalculators:
   - name: "Ideal Weight Calculator"

@@ -1,6 +1,6 @@
 ---
 title: "Anti-Inflammatory Foods: What to Eat and What to Limit"
-description: "A practical guide to anti-inflammatory eating, the best foods to include like oily fish, berries and greens, what to limit, and how the overall pattern matters most."
+description: "A practical guide to anti-inflammatory eating: the best foods to include like oily fish, berries and greens, and what to limit."
 pubDate: 2026-07-01
 relatedCalculators:
   - name: "TDEE Calculator"

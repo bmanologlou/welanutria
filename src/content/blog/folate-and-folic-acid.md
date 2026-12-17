@@ -1,5 +1,6 @@
 ---
 title: "Folate and Folic Acid: Why It Matters and Best Food Sources"
+metaTitle: "Folate vs Folic Acid: Best Food Sources"
 description: "What folate does, why it is so important before and during pregnancy, the difference between folate and folic acid, and the best folate-rich foods to eat."
 pubDate: 2026-06-28
 relatedCalculators:

@@ -1,6 +1,6 @@
 ---
 title: "High-Protein Dairy: Which Has the Most Protein?"
-description: "Cottage cheese, skyr, Greek yogurt, quark and kefir compared by protein, calories and calcium per 100 g, so you can pick the best high-protein dairy for your goals."
+description: "Cottage cheese, skyr, Greek yogurt, quark and kefir compared by protein, calories and calcium per 100 g."
 pubDate: 2026-09-17
 relatedCalculators:
   - name: "Protein Calculator"

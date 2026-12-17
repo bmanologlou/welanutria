@@ -1,7 +1,7 @@
 ---
 title: "Protein Timing: Why How You Spread Protein Matters"
 updatedDate: 2026-11-06
-description: "Total protein matters, but spreading it evenly across meals may matter just as much. How much protein per meal, why distribution helps muscle, and a simple daily approach."
+description: "Spreading protein evenly across meals may matter as much as the total. How much per meal, why it helps muscle, and a simple daily approach."
 pubDate: 2026-11-06
 relatedCalculators:
   - name: "Protein Calculator"

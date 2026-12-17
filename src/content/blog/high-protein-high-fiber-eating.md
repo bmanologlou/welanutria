@@ -1,6 +1,6 @@
 ---
 title: "High-Protein, High-Fibre Eating: The Complete Guide"
-description: "Why protein and fibre are the two nutrients worth building your meals around, how much of each you need, the best foods for both, and how to put it all together."
+description: "Why protein and fibre are worth building your meals around, how much of each you need, and the best foods for both."
 pubDate: 2026-08-23
 updatedDate: 2026-10-08
 relatedCalculators:

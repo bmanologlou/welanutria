@@ -1,6 +1,6 @@
 ---
 title: "Fibermaxxing: How to Eat More Fibre (the Right Way)"
-description: "Fibermaxxing explained: why fibre is the nutrient of 2026, how much you actually need, the best high-fibre foods, and how to increase fibre without the bloating."
+description: "Fibermaxxing explained: how much fibre you actually need, the best high-fibre foods, and how to eat more without the bloating."
 pubDate: 2026-07-10
 updatedDate: 2026-08-23
 relatedCalculators:

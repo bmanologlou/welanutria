@@ -1,6 +1,6 @@
 ---
 title: "15 Foods That Keep You Full (and Help You Eat Less)"
-description: "The most filling foods for weight loss, high in protein, fibre or water so you stay satisfied on fewer calories, plus why some foods fill you up more than others."
+description: "The most filling foods for weight loss, high in protein, fibre or water, so you stay satisfied on fewer calories."
 pubDate: 2026-06-27
 relatedCalculators:
   - name: "Calorie Deficit Calculator"

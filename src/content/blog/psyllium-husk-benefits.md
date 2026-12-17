@@ -1,7 +1,7 @@
 ---
 title: "Psyllium Husk: Benefits, How to Take It and Side Effects"
 updatedDate: 2026-11-06
-description: "What psyllium husk is, its benefits for digestion, cholesterol and blood sugar, how much to take, when, and the side effects to know. A clear, evidence-based guide."
+description: "What psyllium husk does for digestion, cholesterol and blood sugar, how much to take and when, plus the side effects to know."
 pubDate: 2026-11-06
 relatedCalculators:
   - name: "Water Intake Calculator"
