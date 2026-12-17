@@ -82,6 +82,7 @@ export const foodLists = [
   {
     slug: 'high-protein-low-calorie-foods',
     title: 'High-Protein, Low-Calorie Foods',
+    metaTitle: 'High-Protein, Low-Calorie Foods',
     h1: 'High-Protein, Low-Calorie Foods',
     description: 'Foods that pack plenty of protein into few calories, ranked by protein per 100 calories. Ideal for losing fat while keeping muscle.',
     intro: 'When you are in a calorie deficit, foods that deliver lots of protein for very few calories are gold: they keep you full, protect your muscle, and leave room in your budget. This list ranks foods by how much protein they give per 100 calories.',
@@ -508,7 +509,7 @@ export const foodLists = [
     slug: 'high-folate-foods',
     title: 'High-Folate Foods',
     h1: 'High-Folate Foods',
-    description: 'A ranked list of high-folate foods with folate in mcg per 100 g, plus calories and macros. Leafy greens, legumes and more, important before and during pregnancy.',
+    description: 'High-folate foods ranked by folate in mcg per 100 g, plus calories and macros. Leafy greens, legumes and more.',
     intro: 'Folate (vitamin B9) is essential for making cells and DNA, and is especially important before and during pregnancy for healthy development. Many people fall short. This list ranks foods by folate content so you can boost your intake naturally from whole foods.',
     sortBy: 'folate',
     sortDir: 'desc',
