@@ -4,7 +4,7 @@ import JsonLd from '../components/JsonLd.astro';
 import Faq from '../components/Faq.astro';
 
 const { post } = Astro.props;
-const { title, description, pubDate, updatedDate, relatedCalculators = [], faqs = [] } = post.data;
+const { title, metaTitle, description, pubDate, updatedDate, relatedCalculators = [], faqs = [] } = post.data;
 const url = `https://welanutria.com/blog/${post.slug}/`;
 
 const iso = (d) => new Date(d).toISOString();
@@ -42,7 +42,7 @@ const breadcrumb = {
 
 const dateFmt = new Date(pubDate).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 ---
-<Base title={`${title} | welanutria`} description={description} current="blog" ogType="article">
+<Base title={`${metaTitle || title} | welanutria`} description={description} current="blog" ogType="article">
   <JsonLd schema={articleSchema} />
   <JsonLd schema={breadcrumb} />
 
