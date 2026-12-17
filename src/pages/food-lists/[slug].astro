@@ -65,7 +65,7 @@ const relatedLists = (list.related.lists || []).map((s) => getList(s)).filter(Bo
 
 const article = articleSchema({ title: list.h1, description: list.description, url });
 ---
-<Base title={`${list.title}: Ranked by ${list.metricLabel} | welanutria`} description={list.description} current="food-lists">
+<Base title={`${list.metaTitle || `${list.title}: Ranked by ${list.metricLabel}`} | welanutria`} description={list.description} current="food-lists">
   <JsonLd schema={article} />
   <JsonLd schema={itemList} />
   <JsonLd schema={breadcrumb} />
